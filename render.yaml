@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: multi-agent-demo
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: GROK_API_KEY
+        sync: false
+      - key: TWILIO_SID
+        sync: false
+      - key: TWILIO_TOKEN
+        sync: false
+      - key: TWILIO_WA_NUMBER
+        sync: false
